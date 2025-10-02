@@ -1,0 +1,114 @@
+.navbar { 
+    position: sticky;
+    top: 0;
+    background-color: var(--color-fondo);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    z-index: 100;
+}
+
+.navbar-logo {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: var(--color-principal);
+}
+
+
+/* LINKS */
+.nav-links {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 50%;
+    height: 100vh;
+    background: var(--color-fondo);
+    list-style: none;
+    gap: 2rem;
+    font-size: 1.3rem;
+    transition: transform 0.3s ease;
+    transform: translateX(100%);
+    z-index: 99;
+}
+
+.nav-links li {
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--color-titulo);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--color-principal);
+}
+
+.nav-links.active {
+    display: flex;
+    transform: translateX(0);
+}
+
+
+/* BOTÓN MENÚ */
+.menu-btn {
+    font-size: 1.5rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 100;
+    position: relative;
+}
+
+
+/* RESPONSIVE */
+/* TABLET */
+@media (min-width: 768px) {
+
+    .navbar {
+        padding: 1rem 3rem;
+    }
+
+    .navbar-logo {
+        font-size: 1.7rem;
+    }
+
+    .nav-links {
+        gap: 2rem;
+    }
+
+    .nav-links a {
+        font-size: 1rem;
+    }
+}
+
+/* DESKTOP */
+@media (min-width: 1024px) {
+
+    .navbar {
+        padding: 1rem 4rem;
+    }
+
+    .navbar-logo {
+        font-size: 2rem;
+    }
+
+    .nav-links a {
+        font-size: 1.1rem;
+    }
+}
+
+/* PANTALLAS GRANDES */
+@media (min-width: 1400px) {
+
+    .navbar {
+        padding: 1rem 6rem;
+    }
+}
